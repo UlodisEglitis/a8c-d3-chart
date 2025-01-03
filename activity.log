@@ -7822,3 +7822,4 @@
 2025-11-12 14:22:47 fix encoding issue
 2025-04-12 12:32:08 patch memory leak
 2025-07-19 12:00:59 fix misconfiguration
+2025-01-03 03:31:45 add helper function
