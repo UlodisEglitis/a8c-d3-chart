@@ -6178,3 +6178,4 @@
 2025-07-13 11:44:28 fix async issue
 2025-09-10 12:18:57 fix timezone issue
 2025-01-24 12:24:01 update gitignore
+2025-01-10 12:43:13 simplify logic
