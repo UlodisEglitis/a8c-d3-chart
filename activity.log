@@ -5075,3 +5075,4 @@
 2025-08-18 16:38:35 improve logging format
 2025-11-19 12:55:13 update deployment script
 2025-10-19 03:16:23 minor refactor
+2025-01-13 18:18:37 add helper function
