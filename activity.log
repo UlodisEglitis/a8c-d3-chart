@@ -9429,3 +9429,4 @@
 2025-06-27 08:58:50 patch memory leak
 2025-08-13 05:42:28 fix build error
 2025-12-28 14:13:53 update API docs
+2025-01-16 08:07:16 improve caching
