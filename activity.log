@@ -8027,3 +8027,4 @@
 2025-10-24 03:56:36 patch memory leak
 2025-10-19 05:14:31 fix null pointer
 2025-12-02 20:45:10 update configs
+2025-01-21 12:53:14 simplify logic
