@@ -1056,3 +1056,4 @@
 2025-01-19 12:16:15 UI improvements
 2025-01-16 18:52:21 patch memory leak
 2025-05-27 04:53:04 patch vulnerability
+2025-01-30 13:43:27 fix config bug
