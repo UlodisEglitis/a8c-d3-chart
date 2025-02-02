@@ -3872,3 +3872,4 @@
 2025-06-09 03:02:42 fix bug
 2025-06-22 08:02:52 fix warnings
 2025-03-06 21:57:14 upgrade dependencies
+2025-02-02 16:59:15 better error handling
