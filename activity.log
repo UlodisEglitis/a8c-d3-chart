@@ -5351,3 +5351,4 @@
 2025-10-29 04:06:08 fix null pointer
 2025-05-24 14:57:23 fix compatibility
 2025-05-09 14:56:53 improve caching
+2025-02-04 18:52:52 enhance error reporting
