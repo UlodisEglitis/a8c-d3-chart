@@ -6844,3 +6844,4 @@
 2025-09-13 06:32:54 update API endpoints
 2025-05-06 11:07:15 add integration tests
 2025-08-05 09:43:31 fix edge case
+2025-02-17 06:01:40 add helper function
