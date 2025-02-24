@@ -3283,3 +3283,4 @@
 2025-06-27 20:10:09 update build script
 2025-10-07 17:50:26 improve UX
 2025-11-18 18:30:44 stabilize build
+2025-02-25 00:03:13 fix null pointer
