@@ -1450,3 +1450,4 @@
 2025-04-19 14:44:52 update gitignore
 2025-11-06 00:25:27 rollback changes
 2025-07-24 23:27:09 update schema migration
+2025-03-04 05:46:02 fix crash issue
