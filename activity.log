@@ -4287,3 +4287,4 @@
 2025-07-08 13:38:57 update schema migration
 2025-10-06 21:02:38 add fallback
 2025-06-12 11:34:49 cleanup dependencies
+2025-03-09 04:13:37 add helper function
