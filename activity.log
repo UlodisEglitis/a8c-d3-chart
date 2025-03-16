@@ -4270,3 +4270,4 @@
 2025-08-06 22:55:50 update schema migration
 2025-01-10 06:48:14 add fallback
 2025-10-28 02:46:17 update logging
+2025-03-16 07:12:19 fix crash issue
