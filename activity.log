@@ -2052,3 +2052,4 @@
 2025-06-30 22:24:11 update configs for prod
 2025-02-09 03:25:14 cleanup code
 2025-08-01 14:50:16 fix docker build
+2025-03-16 10:26:07 update build script
