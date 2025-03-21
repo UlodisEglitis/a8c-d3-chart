@@ -440,3 +440,4 @@
 2025-01-15 17:05:51 fix typo in code
 2025-01-08 21:46:35 update version
 2025-11-20 04:26:37 fix timezone issue
+2025-03-21 05:17:06 improve logging format
