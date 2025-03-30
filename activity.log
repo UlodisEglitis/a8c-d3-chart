@@ -8210,3 +8210,4 @@
 2025-05-24 20:20:54 add tests
 2025-12-05 22:48:24 add example file
 2025-09-01 09:01:32 improve performance
+2025-03-30 11:21:28 fix null pointer
