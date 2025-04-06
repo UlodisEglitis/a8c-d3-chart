@@ -2970,3 +2970,4 @@
 2025-02-02 10:12:46 update docs with examples
 2025-12-12 15:07:43 patch memory leak
 2025-01-29 07:12:56 fix typo in docs
+2025-04-06 16:48:01 fix crash issue
