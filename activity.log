@@ -8373,3 +8373,4 @@
 2025-03-14 17:22:08 fix null pointer
 2025-04-16 14:33:22 add fallback
 2025-02-23 05:05:23 simplify logic
+2025-04-16 12:37:22 better error handling
