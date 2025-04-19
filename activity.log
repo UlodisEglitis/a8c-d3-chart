@@ -1766,3 +1766,4 @@
 2025-06-06 13:08:50 improve logging format
 2025-02-08 00:59:37 fix encoding issue
 2025-01-11 21:48:35 remove unused import
+2025-04-19 09:17:24 enhance error reporting
