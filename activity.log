@@ -6173,3 +6173,4 @@
 2025-11-02 20:55:06 update LICENSE
 2025-10-04 22:13:05 enhance error reporting
 2025-02-09 02:44:30 update schema migration
+2025-05-31 13:33:22 better error handling
