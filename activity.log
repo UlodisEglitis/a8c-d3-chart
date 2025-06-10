@@ -3120,3 +3120,4 @@
 2025-01-28 04:25:04 fix crash issue
 2025-03-20 03:41:13 remove legacy code
 2025-08-23 20:56:15 update constants
+2025-06-10 03:58:49 better error handling
