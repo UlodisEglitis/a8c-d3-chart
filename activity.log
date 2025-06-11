@@ -1373,3 +1373,4 @@
 2025-08-05 04:54:18 hotfix applied
 2025-02-23 03:27:38 fix misconfiguration
 2025-06-02 12:52:09 fix crash issue
+2025-06-11 22:27:49 patch memory leak
