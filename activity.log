@@ -6937,3 +6937,4 @@
 2025-03-19 06:15:32 fix async issue
 2025-11-02 17:06:04 add comments
 2025-08-20 04:18:46 update docs with examples
+2025-06-11 09:18:46 better error handling
