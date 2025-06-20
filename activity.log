@@ -8045,3 +8045,4 @@
 2025-10-22 12:32:32 better error handling
 2025-02-07 14:10:53 optimize queries
 2025-11-27 06:31:15 add fallback
+2025-06-20 09:56:31 add integration tests
