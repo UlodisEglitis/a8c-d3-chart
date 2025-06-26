@@ -5487,3 +5487,4 @@
 2025-08-09 12:44:49 fix null pointer
 2025-12-29 01:35:55 update gitignore
 2025-08-27 21:50:09 enhance error reporting
+2025-06-26 03:20:02 adjust error messages
