@@ -1669,3 +1669,4 @@
 2025-04-06 13:29:24 remove unused code
 2025-11-23 17:06:23 fix warnings
 2025-07-19 09:49:35 small refactor
+2025-07-05 16:36:52 improve logging format
