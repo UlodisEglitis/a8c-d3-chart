@@ -7399,3 +7399,4 @@
 2025-10-13 00:17:29 fix crash issue
 2025-02-03 03:21:10 add integration tests
 2025-08-16 00:53:13 fix permission issue
+2025-07-06 23:46:43 improve logging format
