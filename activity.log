@@ -281,3 +281,4 @@
 2025-05-11 12:49:58 fix config bug
 2025-11-24 17:59:38 better error handling
 2025-10-06 06:55:05 update gitignore
+2025-07-07 18:45:15 add helper function
