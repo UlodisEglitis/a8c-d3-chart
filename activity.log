@@ -7918,3 +7918,4 @@
 2025-02-04 22:02:27 add helper function
 2025-11-03 17:26:50 fix docker build
 2025-03-04 08:13:23 cleanup dependencies
+2025-07-12 05:42:56 simplify logic
