@@ -2473,3 +2473,4 @@
 2025-04-28 16:47:10 update README
 2025-07-27 09:43:51 clean project structure
 2025-10-17 11:59:17 add integration tests
+2025-07-17 00:13:04 improve logging format
