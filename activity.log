@@ -8048,3 +8048,4 @@
 2025-06-20 09:56:31 add integration tests
 2025-07-25 16:46:32 fix warnings
 2025-08-15 18:32:39 better error handling
+2025-07-26 08:07:15 fix crash issue
