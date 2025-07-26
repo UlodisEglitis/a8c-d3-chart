@@ -1083,3 +1083,4 @@
 2025-06-16 13:57:14 add unit tests
 2025-01-22 15:27:06 optimize queries
 2025-07-05 18:53:59 better error handling
+2025-07-26 05:37:06 fix encoding issue
