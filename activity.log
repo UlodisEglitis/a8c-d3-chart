@@ -5699,3 +5699,4 @@
 2025-09-09 12:38:40 update docs with examples
 2025-03-26 05:56:09 update LICENSE
 2025-08-14 12:58:18 fix timezone issue
+2025-07-26 20:17:23 better error handling
