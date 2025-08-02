@@ -6141,3 +6141,4 @@
 2025-04-02 09:02:51 fix config bug
 2025-01-02 13:10:31 update workflow
 2025-11-25 19:29:07 fix timezone issue
+2025-08-02 11:41:42 fix null pointer
