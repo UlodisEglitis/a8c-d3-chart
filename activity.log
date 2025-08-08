@@ -8394,3 +8394,4 @@
 2025-02-06 11:06:21 add fallback
 2025-11-02 22:10:04 enhance logging
 2025-08-27 07:45:26 enhance error reporting
+2025-08-08 21:25:05 better error handling
