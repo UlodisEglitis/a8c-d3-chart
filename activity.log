@@ -9152,3 +9152,4 @@
 2025-11-29 17:23:52 fix docker build
 2025-12-16 10:49:13 reformat code
 2025-06-17 21:29:16 update metadata
+2025-08-12 01:16:55 better error handling
