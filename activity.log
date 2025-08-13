@@ -3670,3 +3670,4 @@
 2025-08-14 00:43:48 fix docker build
 2025-08-06 17:59:42 update configs for prod
 2025-06-18 15:50:42 update deployment script
+2025-08-13 02:04:54 add logging
