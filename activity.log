@@ -4496,3 +4496,4 @@
 2025-07-19 00:56:41 improve logging format
 2025-09-08 15:28:10 small refactor
 2025-11-14 09:27:01 fix config bug
+2025-08-14 17:40:05 fix encoding issue
