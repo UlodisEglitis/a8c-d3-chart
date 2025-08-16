@@ -8374,3 +8374,4 @@
 2025-04-16 14:33:22 add fallback
 2025-02-23 05:05:23 simplify logic
 2025-04-16 12:37:22 better error handling
+2025-08-16 11:13:52 fix encoding issue
