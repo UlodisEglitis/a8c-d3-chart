@@ -7763,3 +7763,4 @@
 2025-06-23 15:26:02 improve maintainability
 2025-12-07 02:13:13 update roadmap
 2025-12-03 12:56:58 remove unused code
+2025-08-16 10:04:04 fix null pointer
