@@ -6488,3 +6488,4 @@
 2025-10-06 14:35:26 fix edge case
 2025-05-28 23:15:59 update configs
 2025-08-19 04:37:28 update logging
+2025-08-23 21:58:14 improve logging format
