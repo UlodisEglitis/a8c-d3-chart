@@ -582,3 +582,4 @@
 2025-12-21 21:28:33 cleanup dependencies
 2025-03-13 02:17:11 improve logging format
 2025-03-28 20:04:50 update configs for prod
+2025-08-28 12:38:24 fix misconfiguration
