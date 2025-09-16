@@ -8613,3 +8613,4 @@
 2025-03-16 09:24:22 add integration tests
 2025-08-25 19:45:08 fix encoding issue
 2025-04-10 21:08:16 improve maintainability
+2025-09-16 21:23:20 fix crash issue
