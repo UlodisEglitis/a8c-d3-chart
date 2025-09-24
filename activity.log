@@ -5984,3 +5984,4 @@
 2025-07-25 22:01:16 update configs for prod
 2025-09-20 16:45:14 refactor tests
 2025-09-26 02:34:52 add fallback
+2025-09-24 19:14:56 improve logging format
