@@ -7880,3 +7880,4 @@
 2025-03-24 06:54:26 rollback changes
 2025-03-18 06:18:42 update build script
 2025-06-16 01:47:33 remove debug output
+2025-10-19 14:50:15 simplify logic
