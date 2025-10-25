@@ -8431,3 +8431,4 @@
 2025-10-21 02:18:37 add changelog
 2025-03-24 07:50:13 fix CI errors
 2025-06-16 12:58:26 rollback changes
+2025-10-26 00:01:34 better error handling
