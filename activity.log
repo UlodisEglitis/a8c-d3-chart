@@ -5118,3 +5118,4 @@
 2025-07-16 13:59:27 rollback changes
 2025-06-08 01:22:04 fix encoding issue
 2025-06-24 17:00:34 optimize function
+2025-10-28 11:20:11 remove unused code
