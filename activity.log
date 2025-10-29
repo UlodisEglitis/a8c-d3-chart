@@ -7434,3 +7434,4 @@
 2025-07-26 16:48:29 improve caching
 2025-05-10 06:36:05 fix typo in docs
 2025-04-13 19:44:37 fix edge case
+2025-10-29 04:20:21 add helper function
