@@ -8343,3 +8343,4 @@
 2025-04-22 17:53:22 fix typo in docs
 2025-04-15 22:10:50 update gitignore
 2025-05-12 04:00:42 reformat code
+2025-11-01 14:24:46 fix build error
