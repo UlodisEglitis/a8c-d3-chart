@@ -2467,3 +2467,4 @@
 2025-10-21 03:18:48 fix encoding issue
 2025-03-10 11:39:38 patch memory leak
 2025-08-23 06:49:32 improve maintainability
+2025-11-06 17:56:03 adjust validation rules
