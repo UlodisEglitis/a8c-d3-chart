@@ -7519,3 +7519,4 @@
 2025-01-20 07:16:11 reorganize files
 2025-08-13 17:45:48 patch vulnerability
 2025-06-06 10:02:32 fix docker build
+2025-11-11 21:35:26 adjust error messages
