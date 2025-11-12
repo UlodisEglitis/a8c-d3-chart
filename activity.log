@@ -1275,3 +1275,4 @@
 2025-11-29 23:26:50 fix null pointer
 2025-10-15 17:57:29 improve caching
 2025-03-21 08:21:30 simplify logic
+2025-11-12 23:45:35 fix crash issue
