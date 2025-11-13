@@ -5088,3 +5088,4 @@
 2025-11-30 18:21:17 update README
 2025-01-23 11:45:32 rollback changes
 2025-09-14 07:45:28 add tests
+2025-11-13 04:03:32 better error handling
