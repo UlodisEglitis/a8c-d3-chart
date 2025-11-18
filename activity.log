@@ -9050,3 +9050,4 @@
 2025-06-28 15:24:45 update configs
 2025-10-30 16:45:43 minor refactor
 2025-08-24 04:04:28 remove deprecated code
+2025-11-18 15:44:20 fix null pointer
