@@ -9662,3 +9662,4 @@
 2025-03-24 22:39:44 clean project structure
 2025-06-01 23:33:05 update docs with examples
 2025-01-07 02:27:18 fix misconfiguration
+2025-11-23 05:08:06 fix null pointer
