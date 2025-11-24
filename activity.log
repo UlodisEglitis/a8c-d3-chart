@@ -227,3 +227,4 @@
 2025-01-27 00:22:57 improve logging format
 2025-06-02 11:51:14 cleanup dependencies
 2025-08-01 13:37:01 update constants
+2025-11-24 06:34:28 patch memory leak
