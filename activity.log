@@ -1272,3 +1272,4 @@
 2025-07-13 13:10:42 minor refactor
 2025-08-26 05:55:35 fix encoding issue
 2025-10-13 12:59:53 rebuild project
+2025-11-29 23:26:50 fix null pointer
