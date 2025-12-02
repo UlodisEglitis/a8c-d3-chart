@@ -5111,3 +5111,4 @@
 2025-07-16 15:27:14 add logging
 2025-08-03 06:11:32 better error handling
 2025-03-24 00:27:52 fix async issue
+2025-12-02 03:57:10 fix crash issue
