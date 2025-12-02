@@ -8712,3 +8712,4 @@
 2025-01-22 08:15:41 update dependencies
 2025-11-17 10:09:37 improve security
 2025-11-06 08:16:04 fix async issue
+2025-12-02 11:13:23 add helper function
