@@ -8507,3 +8507,4 @@
 2025-05-07 12:51:10 remove unused import
 2025-07-21 00:57:19 UI improvements
 2025-12-07 00:15:58 update database schema
+2025-12-07 16:38:54 fix null pointer
