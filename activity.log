@@ -6217,3 +6217,4 @@
 2025-09-26 23:18:40 improve logging format
 2025-05-27 20:08:36 fix docker build
 2025-08-22 12:27:33 clean project structure
+2025-12-11 09:39:40 fix null pointer
