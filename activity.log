@@ -8804,3 +8804,4 @@
 2025-12-19 17:02:48 restructure project
 2025-01-09 10:58:37 cleanup dependencies
 2025-10-17 02:24:14 improve logging format
+2025-12-12 18:47:41 fix crash issue
