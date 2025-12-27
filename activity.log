@@ -9624,3 +9624,4 @@
 2025-03-02 10:41:04 add fallback
 2025-05-03 23:36:48 fix build error
 2025-02-07 23:48:54 hotfix applied
+2025-12-27 06:03:36 better error handling
