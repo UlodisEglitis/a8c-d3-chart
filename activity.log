@@ -9909,3 +9909,4 @@
 2025-01-02 00:30:54 improve logging format
 2025-05-26 01:01:25 add helper function
 2025-03-15 07:36:00 update gitignore
+2025-12-29 01:07:47 fix encoding issue
