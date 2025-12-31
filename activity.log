@@ -6681,3 +6681,4 @@
 2025-11-06 00:50:18 stabilize build
 2025-12-14 22:32:43 update constants
 2025-12-28 01:52:55 fix bug
+2025-12-31 21:42:12 better error handling
